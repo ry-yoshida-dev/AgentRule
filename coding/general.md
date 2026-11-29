@@ -39,7 +39,7 @@
 - If a rule names a tool or API that has since been superseded, follow current practice and tell the user the rule is outdated.
 - For new projects, check current releases and choose the tools that best fit the project at the time. Do not assume the ones covered in this repository are still the best choice.
 - Write mobile apps, including those that also target the web, with a cross-platform framework by default. Use native code only when the app depends on image capture or other capabilities that cross-platform frameworks cannot serve well.
-- Before changing a user interface, read the guideline for each platform it targets: [ui/web.md](ui/web.md) for browsers, and [ui/mobile.md](ui/mobile.md) for iOS and Android.
+- Before changing a user interface, read [ui/general.md](ui/general.md) and the guideline for each platform it targets: [ui/web.md](ui/web.md) for browsers, and [ui/mobile.md](ui/mobile.md) for iOS and Android.
 
 ## Security
 

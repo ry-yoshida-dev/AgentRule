@@ -2,9 +2,7 @@
 
 ## Controls
 
-- Give buttons icons so that they are intuitive. Icon-only buttons must have a tooltip and an `aria-label`.
-- Draw custom icons with only the marks needed to convey the meaning. Leave out decorative or contextual strokes, such as ground lines or frames, that add nothing to it.
-- Use a slider (`<input type="range">`) for parameters with a known range, and show the current value next to it.
+- Give icon-only buttons a tooltip in addition to the `aria-label`.
 - Show unavailable controls in a disabled state instead of hiding them.
 
 ## Keyboard
@@ -28,10 +26,9 @@ Apply this section when desktop browsers are a primary target.
 
 ## States
 
-- Every view that loads data must handle loading, empty, and error states.
 - Long-running operations must show progress and be cancellable.
 - Show the server connection state when the UI depends on a live backend connection, and contain render failures so that they do not take down the whole page.
 
 ## Verification
 
-- After any screen change, run the build and open the changed screen in a browser. Report honestly when it could not be verified visually.
+- Run the build and open the changed screen in a browser.
