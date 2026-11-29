@@ -30,7 +30,7 @@ paths:
   convention = "numpy"
 
   [tool.ruff.lint.per-file-ignores]
-  "tests/**" = ["D"]
+  "tests/**" = ["D100", "D101", "D102", "D103", "D104"]
   ```
 
 - Do not enable `ISC003`. It requires implicit string concatenation, which python.md prohibits.
