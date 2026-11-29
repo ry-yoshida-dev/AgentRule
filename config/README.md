@@ -8,4 +8,4 @@ Rules for project configuration files, one file per configuration format.
 
 | Component | Description |
 |---|---|
-| [pyproject.md](pyproject.md) | Dependency settings in `pyproject.toml`. |
+| [pyproject.md](pyproject.md) | Dependency and Ruff settings in `pyproject.toml`. |
