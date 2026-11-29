@@ -6,4 +6,6 @@ Review the entire change and point out everything you notice. Always check the f
 - Appropriateness of the approach for its purpose
 - Appropriateness of the responsibilities of functions, classes, and modules
 - Presence of bugs and technical problems
-- Missing functionality that the purpose requires but the change does not provide
+- Presence of duplicated logic
+- Presence of code that is neither part of the public API nor referenced anywhere
+- Presence of the functionality that the repository's responsibility calls for
