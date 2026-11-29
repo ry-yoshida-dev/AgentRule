@@ -1,8 +1,8 @@
 # Review Rules
 
-When reviewing, check the following:
+Review the entire change and point out everything you notice. Always check the following:
 
-- Whether the approach is appropriate for its purpose
-- Whether the responsibilities of functions, classes, and modules are appropriate
-- Likely bugs and technical problems
-- Redundancy in the folder structure and file names (see Structure in [general.md](../general.md))
+- Compliance with the rules defined in AgentRule
+- Appropriateness of the approach for its purpose
+- Appropriateness of the responsibilities of functions, classes, and modules
+- Presence of bugs and technical problems
