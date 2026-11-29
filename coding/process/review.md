@@ -1,6 +1,6 @@
 # Review Rules
 
-Review the entire change and point out everything you notice. Always check the following:
+When reviewing, point out everything you notice. In addition, always check the following:
 
 - Compliance with the rules defined in AgentRule
 - Appropriateness of the approach for its purpose
