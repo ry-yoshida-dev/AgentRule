@@ -28,6 +28,9 @@ paths:
 
   [tool.ruff.lint.pydocstyle]
   convention = "numpy"
+
+  [tool.ruff.lint.per-file-ignores]
+  "tests/**" = ["D"]
   ```
 
 - Do not enable `ISC003`. It requires implicit string concatenation, which python.md prohibits.
