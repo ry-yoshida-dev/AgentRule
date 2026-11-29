@@ -14,3 +14,4 @@ Rules for writing software. Agents read [general.md](general.md) for any coding 
 | [framework/](framework/README.md) | Rules for building applications with a specific framework (e.g., React, SwiftUI). |
 | [config/](config/README.md) | Rules for project configuration files (e.g., `pyproject.toml`). |
 | [ui/](ui/README.md) | Guidelines to consider when building user interfaces (e.g., web, mobile). |
+| [process/](process/README.md) | Rules for each stage of coding work, such as review. |
