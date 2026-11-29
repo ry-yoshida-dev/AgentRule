@@ -2,7 +2,7 @@
 
 ## Overview
 
-Rules for writing software. Agents read [general.md](general.md) for any coding task, then follow the Components table to the files relevant to the task.
+Rules for any work involving code. Agents read [general.md](general.md) for any coding task, then follow the Components table to the files relevant to the task.
 
 ## Components
 

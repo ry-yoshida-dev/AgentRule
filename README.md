@@ -9,7 +9,7 @@ Shared rules for AI agents, synchronized across machines with Git.
 | Component | Description |
 |---|---|
 | [general.md](general.md) | Rules that apply to all work. Always read this file. |
-| [coding/](coding/README.md) | Rules for writing software. |
+| [coding/](coding/README.md) | Rules for any work involving code. |
 
 ## Usage
 
