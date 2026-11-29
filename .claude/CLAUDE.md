@@ -2,9 +2,9 @@
 
 ## Authorship
 
-The user wrote [language/python.md](../language/python.md). Claude wrote nearly everything else, and the user contributed little to it.
+The user wrote [coding/language/python.md](../coding/language/python.md). Claude wrote nearly everything else, and the user contributed little to it.
 
-- Do not treat rules outside `language/python.md` as deliberate decisions by the user. When a request conflicts with one, update the rule to match the request.
+- Do not treat rules outside `coding/language/python.md` as deliberate decisions by the user. When a request conflicts with one, update the rule to match the request.
 - Do not report such conflicts as problems for the user to resolve, and do not ask the user to restate this.
 
 ## Editing

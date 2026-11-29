@@ -1,0 +1,16 @@
+# coding
+
+## Overview
+
+Rules for writing software. Agents read [general.md](general.md) for any coding task, then follow the Components table to the files relevant to the task.
+
+## Components
+
+| Component | Description |
+|---|---|
+| [general.md](general.md) | Documentation, design, structure, tooling, and security rules for all coding work. |
+| [git.md](git.md) | Rules for commits, ignored files, and CI. |
+| [language/](language/README.md) | Rules each programming language must follow (e.g., Python, TypeScript, Swift). |
+| [framework/](framework/README.md) | Rules for building applications with a specific framework (e.g., React, SwiftUI). |
+| [config/](config/README.md) | Rules for project configuration files (e.g., `pyproject.toml`). |
+| [ui/](ui/README.md) | Guidelines to consider when building user interfaces (e.g., web, mobile). |
