@@ -1,5 +1,9 @@
 # General UI Rules
 
+## Proposals
+
+- Before implementing a proposed screen change, present a mockup close to the actual screen (an HTML file, for example), and implement only after the user approves it.
+
 ## Appearance
 
 - Build the UI to support only one of light mode or dark mode.
