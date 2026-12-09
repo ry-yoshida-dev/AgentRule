@@ -14,6 +14,7 @@ The user wrote [coding/language/python.md](../coding/language/python.md). Claude
 ## Writing
 
 - Do not overuse `e.g.` when writing rules. State the rule itself, and add an example only at key points where it helps.
+- Do not add prohibitions casually, because a prohibition stops agents from choosing that approach even where it fits.
 
 ## Git
 
