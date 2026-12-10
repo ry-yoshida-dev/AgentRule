@@ -13,5 +13,6 @@ Rules for any work involving code. Agents read [general.md](general.md) for any 
 | [language/](language/README.md) | Rules each programming language must follow (e.g., Python, TypeScript, Swift). |
 | [framework/](framework/README.md) | Rules for building applications with a specific framework (e.g., React, SwiftUI). |
 | [config/](config/README.md) | Rules for project configuration files (e.g., `pyproject.toml`). |
+| [readme/](readme/README.md) | Rules for writing `README.md` files. |
 | [ui/](ui/README.md) | Guidelines to consider when building user interfaces (e.g., web, mobile). |
 | [process/](process/README.md) | Rules for each stage of coding work, such as review. |

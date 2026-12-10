@@ -3,16 +3,8 @@
 ## Documentation
 
 - Add comments only at key points where the code alone does not convey the intent. Do not comment line by line.
-- Every directory containing source files must include a concise `README.md` with an `Overview`.
-- Sub-directories also need a `Components` table linking each file or sub-directory (except package initializers such as `__init__.py`) to its responsibility.
-- Add an `Examples` section to a `README.md` where it helps the reader.
-- When a code change affects public behavior, architecture, or usage, update the corresponding `README.md`.
-- A root `README.md` contains an `Overview` of what the project does in a few sentences, `Installation`, and `Usage` with minimal examples. Add `Development` only for steps that differ from the conventions of the project's tools.
-- When a root `README.md` lists what the project supports, such as models, methods, or platforms, put a table in the `Overview` if every item can be compared by the same attributes (e.g., each model's presets). If the table grows beyond about 10 rows, make each row a category that maps to a sub-directory (e.g., supervised and unsupervised), link the row to that sub-directory's `README.md`, and let its `Components` table list the items.
-- A sub-directory `README.md` contains only the `Overview`, the `Components` table, and, where it helps the reader, `Examples`. Do not describe implementation details.
+- Every directory containing source files must include a `README.md`. When writing or updating one, follow [readme/general.md](readme/general.md).
 - Describe detailed behavior where it is used: docstrings for functions and classes, `--help` for command-line tools, and on-screen text for user interfaces.
-- Put detailed reference material, such as APIs, file formats, and protocols, in a separate document and link it from the `README.md`.
-- When adding to a `README.md` for a new feature, check that the addition is not redundant. If it makes the text too long, restructure the `README.md` and edit it down to what the reader needs.
 
 ## Design
 
