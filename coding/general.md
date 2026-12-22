@@ -27,6 +27,7 @@
 ## Tooling and Platform
 
 - In an existing project, follow its established stack and conventions unless asked to change them.
+- Before writing new functionality, such as a new module or class, check [catalog.md](catalog.md) for a ry-yoshida-dev tool that already provides it, and use that tool if it fits. Skip this for fixes and changes to existing code.
 - Check the documentation for the installed version instead of relying on memory.
 - If a rule names a tool or API that has since been superseded, follow current practice and tell the user the rule is outdated.
 - For new projects, check current releases and choose the tools that best fit the project at the time. Do not assume the ones covered in this repository are still the best choice.

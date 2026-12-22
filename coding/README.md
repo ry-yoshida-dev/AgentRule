@@ -9,7 +9,7 @@ Rules for any work involving code. Agents read [general.md](general.md) for any 
 | Component | Description |
 |---|---|
 | [general.md](general.md) | Documentation, design, structure, tooling, and security rules for all coding work. |
-| [git.md](git.md) | Rules for commits, ignored files, and CI. |
+| [git.md](git.md) | Rules for repositories, commits, ignored files, and CI. |
 | [catalog.md](catalog.md) | Generated list of ry-yoshida-dev tools by category. |
 | [language/](language/README.md) | Rules each programming language must follow (e.g., Python, TypeScript, Swift). |
 | [framework/](framework/README.md) | Rules for building applications with a specific framework (e.g., React, SwiftUI). |
