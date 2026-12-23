@@ -116,6 +116,7 @@ Give each repository exactly one of these category topics:
 | Repository | Description |
 |---|---|
 | [CADHandler](https://github.com/ry-yoshida-dev/CADHandler) | Builds solids from primitives and boolean operations over PythonSCAD and CadQuery, and exports STL, 3MF, and STEP. |
+| [CameraParameter](https://github.com/ry-yoshida-dev/CameraParameter) | Camera intrinsics, extrinsics and full camera parameters as arrays for photogrammetry and 3DGS, with COLMAP models and handedness tracking. |
 | [CartesianAxis3D](https://github.com/ry-yoshida-dev/CartesianAxis3D) | 3D Cartesian coordinate systems: axes, handedness, forward/right/up orientation, and the conventions of common software. |
 | [Geometry](https://github.com/ry-yoshida-dev/Geometry) | 2D and 3D geometry primitives: points, lines, vectors, bounding boxes, polar coordinates, and surface normals. |
 | [HandednessRotation](https://github.com/ry-yoshida-dev/HandednessRotation) | 3D rotations tagged with the handedness of their coordinate frame, so mismatched conventions cannot be composed. |
@@ -166,14 +167,16 @@ Give each repository exactly one of these category topics:
 | Repository | Description |
 |---|---|
 | [WebAuth](https://github.com/ry-yoshida-dev/WebAuth) | Sign-in for web applications: React screens and a FastAPI server, with email and password or OAuth and OpenID Connect providers. |
+| [WebOrganization](https://github.com/ry-yoshida-dev/WebOrganization) | Members, teams and projects for web applications sharing files: a FastAPI server with configurable ways of linking teams and projects. |
 
 ## General utilities
 
 | Repository | Description |
 |---|---|
+| [ArrayType](https://github.com/ry-yoshida-dev/ArrayType) | NumPy array type aliases named by dtype, so one name always means the same dtype across packages. |
 | [DatetimeNormalizer](https://github.com/ry-yoshida-dev/DatetimeNormalizer) | Reads date and time text written in many ways, including Japanese notation, into one canonical value without guessing. |
-| [EditHistory](https://github.com/ry-yoshida-dev/EditHistory) | Dependency-free undo and redo history of immutable states, kept separately per key. |
 | [IDManager](https://github.com/ry-yoshida-dev/IDManager) | Thread-safe sequential integer IDs with a configurable start and step. |
 | [License](https://github.com/ry-yoshida-dev/License) | Describes code, model, and dataset licenses by their terms and assesses whether an intended use is permitted. |
 | [ProgressBar](https://github.com/ry-yoshida-dev/ProgressBar) | Renders a progress bar with rich, tqdm, or another library available at runtime, falling back to a plain bar. |
+| [PythonEditHistory](https://github.com/ry-yoshida-dev/PythonEditHistory) | Dependency-free undo and redo history of immutable states, kept separately per key. |
 | [Units](https://github.com/ry-yoshida-dev/Units) | Physical quantities and unit conversion for length, angle, time, speed, mass, temperature, pressure, and more. |
