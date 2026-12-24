@@ -115,13 +115,17 @@ Give each repository exactly one of these category topics:
 
 | Repository | Description |
 |---|---|
+| [BundleAdjustment](https://github.com/ry-yoshida-dev/BundleAdjustment) | Bundle adjustment for cameras of any camera model: Levenberg-Marquardt with the Schur complement, robust losses, fixed parameters, and propagated covariances. |
 | [CADHandler](https://github.com/ry-yoshida-dev/CADHandler) | Builds solids from primitives and boolean operations over PythonSCAD and CadQuery, and exports STL, 3MF, and STEP. |
 | [CameraParameter](https://github.com/ry-yoshida-dev/CameraParameter) | Camera intrinsics, extrinsics and full camera parameters as arrays for photogrammetry and 3DGS, with COLMAP models and handedness tracking. |
 | [CartesianAxis3D](https://github.com/ry-yoshida-dev/CartesianAxis3D) | 3D Cartesian coordinate systems: axes, handedness, forward/right/up orientation, and the conventions of common software. |
 | [Geometry](https://github.com/ry-yoshida-dev/Geometry) | 2D and 3D geometry primitives: points, lines, vectors, bounding boxes, polar coordinates, and surface normals. |
 | [HandednessRotation](https://github.com/ry-yoshida-dev/HandednessRotation) | 3D rotations tagged with the handedness of their coordinate frame, so mismatched conventions cannot be composed. |
+| [MultiViewGeometry](https://github.com/ry-yoshida-dev/MultiViewGeometry) | Ray-based minimal solvers for any camera model: relative pose by the five- and eight-point methods, absolute pose by P3P, and triangulation, as sample consensus solvers. |
 | [Projective](https://github.com/ry-yoshida-dev/Projective) | Projective geometry: essential and fundamental matrices, and perspective transforms estimated from point correspondences. |
 | [Rotation](https://github.com/ry-yoshida-dev/Rotation) | 3D rotations in SO(3): matrix, quaternion, rotation vector, and Euler angles with shared operations and Kabsch estimation. |
+| [StereoMeasurement](https://github.com/ry-yoshida-dev/StereoMeasurement) | Stereo photogrammetry with any camera model: triangulation, rectification, disparity to depth, and distances and areas with propagated uncertainty. |
+| [ViewGraph](https://github.com/ry-yoshida-dev/ViewGraph) | Graphs of images linked by verified feature matches: feature tracks, connected components, and maximum spanning forests, with any two-view geometry on the edges. |
 
 ## Geospatial
 
