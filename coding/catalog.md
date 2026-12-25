@@ -90,6 +90,7 @@ Give each repository exactly one of these category topics:
 | [HypothesisTest](https://github.com/ry-yoshida-dev/HypothesisTest) | Statistical hypothesis tests behind one API, returning statistic, p-value, and confidence interval, with multiple comparison correction. |
 | [RandomSample](https://github.com/ry-yoshida-dev/RandomSample) | Dependency-free sampling of arrays and streams: weighted, reservoir, Bernoulli, and stratified sampling. |
 | [RankingAggregation](https://github.com/ry-yoshida-dev/RankingAggregation) | Combines several rankings, with ties, gaps, and weights, into one consensus ranking. |
+| [SampleConsensus](https://github.com/ry-yoshida-dev/SampleConsensus) | Model-independent sample consensus in pure NumPy: RANSAC, MSAC, LMedS and MAGSAC++ with uniform and PROSAC sampling, batched hypotheses, and local optimization. |
 | [SurveySchema](https://github.com/ry-yoshida-dev/SurveySchema) | Survey question types and the format of their answers, including why a value is missing, independent of the medium. |
 | [Variable](https://github.com/ry-yoshida-dev/Variable) | Defines variables by their measurement properties and tells which aggregations and operations are meaningful for each. |
 
@@ -123,8 +124,9 @@ Give each repository exactly one of these category topics:
 | [HandednessRotation](https://github.com/ry-yoshida-dev/HandednessRotation) | 3D rotations tagged with the handedness of their coordinate frame, so mismatched conventions cannot be composed. |
 | [MultiViewGeometry](https://github.com/ry-yoshida-dev/MultiViewGeometry) | Ray-based minimal solvers for any camera model: relative pose by the five- and eight-point methods, absolute pose by P3P, and triangulation, as sample consensus solvers. |
 | [Projective](https://github.com/ry-yoshida-dev/Projective) | Projective geometry: essential and fundamental matrices, and perspective transforms estimated from point correspondences. |
-| [Rotation](https://github.com/ry-yoshida-dev/Rotation) | 3D rotations in SO(3): matrix, quaternion, rotation vector, and Euler angles with shared operations and Kabsch estimation. |
+| [Rotation](https://github.com/ry-yoshida-dev/Rotation) | Immutable 3D rotations as matrices, rotation vectors, and quaternions, single or batched, with closed-form NumPy conversions, Jacobians, means, and vector alignment. |
 | [StereoMeasurement](https://github.com/ry-yoshida-dev/StereoMeasurement) | Stereo photogrammetry with any camera model: triangulation, rectification, disparity to depth, and distances and areas with propagated uncertainty. |
+| [StructureFromMotion](https://github.com/ry-yoshida-dev/StructureFromMotion) | Incremental structure from motion for any camera model, from keypoints and putative matches to refined cameras and points. |
 | [ViewGraph](https://github.com/ry-yoshida-dev/ViewGraph) | Graphs of images linked by verified feature matches: feature tracks, connected components, and maximum spanning forests, with any two-view geometry on the edges. |
 
 ## Geospatial
