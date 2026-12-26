@@ -41,9 +41,8 @@ paths:
 
 ## Construction
 
-- Group the parameters of each processing class (parameters, config, settings) into one dataclass, and give that dataclass a `build()` method that returns the processing class. Callers construct processing classes through it.
-- A parent settings dataclass holds the settings dataclasses of its components as fields, and its `build()` calls their `build()`. Switch implementations with an `Enum` field in the settings.
-- Make every such dataclass buildable from a Hydra YAML section through DictConfigHandler and DataclassInitializer, so that swapping YAML files alone reconfigures the behavior. Shape the fields to types DataclassInitializer supports instead of loosening it.
+- Give each processing class a dataclass that holds its settings (e.g., `Parameters`, `Config`), and drive the processing class from it. How the dataclass drives the class is a design choice; no particular method name is required.
+- Make these dataclasses buildable from a Hydra YAML section through DictConfigHandler and DataclassInitializer. Shape the fields to types DataclassInitializer supports instead of loosening it.
 
 ## Errors
 
