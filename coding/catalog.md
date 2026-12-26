@@ -109,6 +109,7 @@ Give each repository exactly one of these category topics:
 | Repository | Description |
 |---|---|
 | [DistanceMetric](https://github.com/ry-yoshida-dev/DistanceMetric) | NumPy pairwise, cross, and elementwise distances and similarities, grouped into metric families. |
+| [GraphAnalysis](https://github.com/ry-yoshida-dev/GraphAnalysis) | Graph analysis on SciPy sparse matrices: paths, components, spanning forests, flows, matchings, spectra, and centrality, directed or undirected. |
 | [LinearAssignment](https://github.com/ry-yoshida-dev/LinearAssignment) | Bipartite assignment on cost or score matrices by the Hungarian, greedy, or mutual optimal method. |
 | [OptimalTransport](https://github.com/ry-yoshida-dev/OptimalTransport) | POT optimal transport solvers behind one typed API, returning a transport plan with assignments and barycentric projection. |
 
@@ -135,6 +136,7 @@ Give each repository exactly one of these category topics:
 |---|---|
 | [AddressCodecJP](https://github.com/ry-yoshida-dev/AddressCodecJP) | Normalizes Japanese addresses and converts them to and from address codes and coordinates of the Address Base Registry. |
 | [GeoCoordinate](https://github.com/ry-yoshida-dev/GeoCoordinate) | Geographic coordinates: distances, bearings, GeoJSON, and conversions between JGD2011, plane rectangular, UTM, and Web Mercator. |
+| [Georeferencing](https://github.com/ry-yoshida-dev/Georeferencing) | Places 3D reconstructions in the world: tangent frames, explicit heights, Exif GPS and RTK priors, ground control points, and accuracy reports. |
 | [WebMap](https://github.com/ry-yoshida-dev/WebMap) | React map view for web GIS tools, with basemaps of Japan and the world, 3D terrain, and the exact extent shown. |
 
 ## Annotation formats
