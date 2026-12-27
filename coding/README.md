@@ -8,7 +8,7 @@ Rules for any work involving code. Agents read [general.md](general.md) for any 
 
 | Component | Description |
 |---|---|
-| [general.md](general.md) | Documentation, design, structure, tooling, and security rules for all coding work. |
+| [general.md](general.md) | Documentation, design, structure, tooling, heavy command, and security rules for all coding work. |
 | [git.md](git.md) | Rules for repositories, commits, ignored files, and CI. |
 | [catalog.md](catalog.md) | Generated list of ry-yoshida-dev tools by category. |
 | [language/](language/README.md) | Rules each programming language must follow (e.g., Python, TypeScript, Swift). |
@@ -17,3 +17,4 @@ Rules for any work involving code. Agents read [general.md](general.md) for any 
 | [readme/](readme/README.md) | Rules for writing `README.md` files. |
 | [ui/](ui/README.md) | Guidelines to consider when building user interfaces (e.g., web, mobile). |
 | [process/](process/README.md) | Rules for each stage of coding work, such as review. |
+| [hooks/](hooks/README.md) | Scripts that enforce these rules in Claude Code. |

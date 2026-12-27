@@ -34,6 +34,13 @@
 - Write mobile apps, including those that also target the web, with a cross-platform framework by default. Use native code only when the app depends on image capture or other capabilities that cross-platform frameworks cannot serve well.
 - Before changing a user interface, read [ui/general.md](ui/general.md) and the guideline for each platform it targets: [ui/web.md](ui/web.md) for browsers, and [ui/mobile.md](ui/mobile.md) for iOS and Android.
 
+## Heavy Commands
+
+- Run tests, type checks, and trial runs of programs through [CommandQueue](https://github.com/ry-yoshida-dev/CommandQueue), in the background: `command-queue run -- <command>`.
+- Use `--priority first` for light trial runs that finish in 1 to 2 seconds. Otherwise use it only when instructed.
+- Use `--priority last` for heavy work, such as full test suites, training, and processing large amounts of data.
+- Specify the memory with `--memory` only when running out of memory is expected.
+
 ## Security
 
 - Before adding a dependency, confirm that the package name is the intended one. For packages that are not widely used, also check the publisher, maintenance activity, known vulnerabilities, and install scripts.
