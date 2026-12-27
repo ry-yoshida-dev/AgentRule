@@ -29,9 +29,11 @@ Give each repository exactly one of these category topics:
 |---|---|
 | [Color](https://github.com/ry-yoshida-dev/Color) | Converts colors between RGB, BGR, hex, HSV, and grayscale, and assigns stable colors to identifiers and ratios. |
 | [ImageContainer](https://github.com/ry-yoshida-dev/ImageContainer) | One interface for images held as NumPy arrays, PIL images, or torch tensors, with explicit RGB/BGR/GRAY channel order. |
+| [ImageDrawing](https://github.com/ry-yoshida-dev/ImageDrawing) | Draws anti-aliased points, lines, boxes, polygons, masks, and Unicode labels on PIL images or NumPy arrays through one interface over Pillow or OpenCV. |
 | [ImageExifExtractor](https://github.com/ry-yoshida-dev/ImageExifExtractor) | Reads Exif metadata, including GPS location and DJI gimbal angles, and writes location, direction, and capture time back into JPEG files. |
 | [ImageHash](https://github.com/ry-yoshida-dev/ImageHash) | Perceptual image hashes (pHash, average, block mean, wavelet, and more) and the distances between them. |
 | [ImageRegistration](https://github.com/ry-yoshida-dev/ImageRegistration) | Estimates a perspective transform between two frames by ECC, keypoint matching, or optical flow, and applies it frame by frame to video. |
+| [ImageSize](https://github.com/ry-yoshida-dev/ImageSize) | The width and height of an image in pixels, as one validated Python type. |
 | [OpenCVKeypoint](https://github.com/ry-yoshida-dev/OpenCVKeypoint) | Typed wrappers for OpenCV keypoint detection, descriptor matching, and dense and sparse optical flow. |
 | [OpenCVUtility](https://github.com/ry-yoshida-dev/OpenCVUtility) | OpenCV flags, such as interpolation and USAC robust estimation, as typed enums resolved to cv2 constants. |
 | [SphereImageProcessor](https://github.com/ry-yoshida-dev/SphereImageProcessor) | Remaps fisheye and equirectangular images to other views from a field of view and a rotation. |
@@ -60,10 +62,12 @@ Give each repository exactly one of these category topics:
 |---|---|
 | [DepthEstimation](https://github.com/ry-yoshida-dev/DepthEstimation) | Monocular depth models, such as Depth Anything and Depth Pro, behind one interface, returning metric or relative depth maps. |
 | [InferenceEngine](https://github.com/ry-yoshida-dev/InferenceEngine) | Task-independent inference: runtime, device, and precision, running PyTorch, ONNX Runtime, or Triton models, and ONNX export. |
+| [ObjectDetection](https://github.com/ry-yoshida-dev/ObjectDetection) | Closed-set object detection with D-FINE, RF-DETR, RT-DETR, LW-DETR, and DETR-family checkpoints, dataset class tables, native box formats, GPU-resident results, declared licensing, and a visualizer. |
 | [OpenVocabularyClassification](https://github.com/ry-yoshida-dev/OpenVocabularyClassification) | CLIP- and SigLIP-family image classifiers behind one interface, with text and image prompts, on PyTorch, ONNX, or Triton. |
 | [OpenVocabularyDetector](https://github.com/ry-yoshida-dev/OpenVocabularyDetector) | Open-vocabulary object detectors, such as OWLv2 and Grounding DINO, behind one interface with text and image prompts. |
 | [OpenVocabularySegmentation](https://github.com/ry-yoshida-dev/OpenVocabularySegmentation) | Segmentation models of Hugging Face transformers behind interfaces for prompted, promptable, automatic, and video segmentation. |
 | [OVIR-GUI](https://github.com/ry-yoshida-dev/OVIR-GUI) | Browser interface to run, compare, and export open-vocabulary classification, detection, and segmentation on images and videos. |
+| [PoseEstimation](https://github.com/ry-yoshida-dev/PoseEstimation) | Human pose keypoint layouts with named body parts and side-colored skeletons, layout conversion, typed 2D and 3D poses, and a resolution-independent visualizer. |
 | [ReID-Inference](https://github.com/ry-yoshida-dev/ReID-Inference) | Person re-identification feature extraction from checkpoints of several popular codebases, one NumPy file per image. |
 | [TorchModules](https://github.com/ry-yoshida-dev/TorchModules) | PyTorch inference helpers: device and float16 setup, config-driven torchvision preprocessing, and image datasets. |
 
@@ -79,6 +83,8 @@ Give each repository exactly one of these category topics:
 | [DeepLearningLoss](https://github.com/ry-yoshida-dev/DeepLearningLoss) | Typed PyTorch loss functions grouped by what they compare, with guidance on which suit a learning task. |
 | [DensityEstimation](https://github.com/ry-yoshida-dev/DensityEstimation) | Kernel density, Gaussian mixture, and k-NN density estimators behind one API, compared by cross-validation. |
 | [FaissWrapper](https://github.com/ry-yoshida-dev/FaissWrapper) | A typed interface for FAISS similarity search that selects the index from a data type, search method, and metric. |
+| [HuggingFaceAccount](https://github.com/ry-yoshida-dev/HuggingFaceAccount) | Hugging Face Hub settings held in the program (token, endpoint, cache, offline per call), with login, credentials, and gated-repository access checks. |
+| [ModelDownloader](https://github.com/ry-yoshida-dev/ModelDownloader) | Downloads model weights declared with their format, license, and origin, refusing unsafe pickles and unpermitted uses, and mirrors redistributable weights to Hugging Face. |
 | [ParameterOptimizer](https://github.com/ry-yoshida-dev/ParameterOptimizer) | Tunes anything built from a DictConfig, given a search space that names only the keys to tune. |
 | [TimeSeriesDL](https://github.com/ry-yoshida-dev/TimeSeriesDL) | 87 deep learning models for time series forecasting, classification, and regression behind one PyTorch interface per task. |
 
@@ -151,6 +157,7 @@ Give each repository exactly one of these category topics:
 
 | Repository | Description |
 |---|---|
+| [FileDownloader](https://github.com/ry-yoshida-dev/FileDownloader) | Downloads files from URLs, Google Drive, and the Hugging Face Hub with sha256 verification, resumable transfers, mirror fallback, archive members, and a download policy. |
 | [FileHandler](https://github.com/ry-yoshida-dev/FileHandler) | Saves and loads JSON, pickle, YAML, and HDF5 with format detection and atomic replacement, plus text and XML helpers. |
 | [HDF5Container](https://github.com/ry-yoshida-dev/HDF5Container) | Reads and writes hierarchical HDF5 files, with a column store for many small fixed-shape rows. |
 
@@ -182,6 +189,7 @@ Give each repository exactly one of these category topics:
 | Repository | Description |
 |---|---|
 | [ArrayType](https://github.com/ry-yoshida-dev/ArrayType) | NumPy array type aliases named by dtype, so one name always means the same dtype across packages. |
+| [CommandQueue](https://github.com/ry-yoshida-dev/CommandQueue) | Runs heavy commands of one machine in priority order within a shared memory limit. |
 | [DatetimeNormalizer](https://github.com/ry-yoshida-dev/DatetimeNormalizer) | Reads date and time text written in many ways, including Japanese notation, into one canonical value without guessing. |
 | [IDManager](https://github.com/ry-yoshida-dev/IDManager) | Thread-safe sequential integer IDs with a configurable start and step. |
 | [License](https://github.com/ry-yoshida-dev/License) | Describes code, model, and dataset licenses by their terms and assesses whether an intended use is permitted. |
