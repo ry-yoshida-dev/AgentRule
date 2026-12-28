@@ -33,7 +33,7 @@ Give each repository exactly one of these category topics:
 | [ImageExifExtractor](https://github.com/ry-yoshida-dev/ImageExifExtractor) | Reads Exif metadata, including GPS location and DJI gimbal angles, and writes location, direction, and capture time back into JPEG files. |
 | [ImageHash](https://github.com/ry-yoshida-dev/ImageHash) | Perceptual image hashes (pHash, average, block mean, wavelet, and more) and the distances between them. |
 | [ImageRegistration](https://github.com/ry-yoshida-dev/ImageRegistration) | Estimates a perspective transform between two frames by ECC, keypoint matching, or optical flow, and applies it frame by frame to video. |
-| [ImageSize](https://github.com/ry-yoshida-dev/ImageSize) | The width and height of an image in pixels, as one validated Python type. |
+| [ImageTools](https://github.com/ry-yoshida-dev/ImageTools) | The width and height of an image as one type, and resizing and cropping of PIL images, NumPy arrays, torch tensors, and image containers. |
 | [OpenCVKeypoint](https://github.com/ry-yoshida-dev/OpenCVKeypoint) | Typed wrappers for OpenCV keypoint detection, descriptor matching, and dense and sparse optical flow. |
 | [OpenCVUtility](https://github.com/ry-yoshida-dev/OpenCVUtility) | OpenCV flags, such as interpolation and USAC robust estimation, as typed enums resolved to cv2 constants. |
 | [SphereImageProcessor](https://github.com/ry-yoshida-dev/SphereImageProcessor) | Remaps fisheye and equirectangular images to other views from a field of view and a rotation. |
