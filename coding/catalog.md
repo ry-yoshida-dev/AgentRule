@@ -33,7 +33,7 @@ Give each repository exactly one of these category topics:
 | [ImageExifExtractor](https://github.com/ry-yoshida-dev/ImageExifExtractor) | Reads Exif metadata, including GPS location and DJI gimbal angles, and writes location, direction, and capture time back into JPEG files. |
 | [ImageHash](https://github.com/ry-yoshida-dev/ImageHash) | Perceptual image hashes (pHash, average, block mean, wavelet, and more) and the distances between them. |
 | [ImageRegistration](https://github.com/ry-yoshida-dev/ImageRegistration) | Estimates a perspective transform between two frames by ECC, keypoint matching, or optical flow, and applies it frame by frame to video. |
-| [ImageTools](https://github.com/ry-yoshida-dev/ImageTools) | The width and height of an image as one type, and resizing and cropping of PIL images, NumPy arrays, torch tensors, and image containers. |
+| [ImageTools](https://github.com/ry-yoshida-dev/ImageTools) | Image size type and resizing by scale, size, side, or padding for PIL images, NumPy arrays, torch tensors, and image containers. |
 | [OpenCVKeypoint](https://github.com/ry-yoshida-dev/OpenCVKeypoint) | Typed wrappers for OpenCV keypoint detection, descriptor matching, and dense and sparse optical flow. |
 | [OpenCVUtility](https://github.com/ry-yoshida-dev/OpenCVUtility) | OpenCV flags, such as interpolation and USAC robust estimation, as typed enums resolved to cv2 constants. |
 | [SphereImageProcessor](https://github.com/ry-yoshida-dev/SphereImageProcessor) | Remaps fisheye and equirectangular images to other views from a field of view and a rotation. |
@@ -61,7 +61,9 @@ Give each repository exactly one of these category topics:
 | Repository | Description |
 |---|---|
 | [DepthEstimation](https://github.com/ry-yoshida-dev/DepthEstimation) | Monocular depth models, such as Depth Anything and Depth Pro, behind one interface, returning metric or relative depth maps. |
+| [ImageEncoding](https://github.com/ry-yoshida-dev/ImageEncoding) | Turns images into global and local features with CNN, ViT, DINOv2, CLIP, SigLIP and person re-identification models, and texts into the joint space of CLIP and SigLIP. |
 | [InferenceEngine](https://github.com/ry-yoshida-dev/InferenceEngine) | Task-independent inference: runtime, device, and precision, running PyTorch, ONNX Runtime, or Triton models, and ONNX export. |
+| [JointDetection](https://github.com/ry-yoshida-dev/JointDetection) | Gives a tracker the detections of every frame with an optional appearance embedding and pose of each, from models chosen by Hydra and run concurrently. |
 | [ObjectDetection](https://github.com/ry-yoshida-dev/ObjectDetection) | Closed-set object detection with D-FINE, RF-DETR, RT-DETR, LW-DETR, and DETR-family checkpoints, dataset class tables, native box formats, GPU-resident results, declared licensing, and a visualizer. |
 | [OpenVocabularyClassification](https://github.com/ry-yoshida-dev/OpenVocabularyClassification) | CLIP- and SigLIP-family image classifiers behind one interface, with text and image prompts, on PyTorch, ONNX, or Triton. |
 | [OpenVocabularyDetector](https://github.com/ry-yoshida-dev/OpenVocabularyDetector) | Open-vocabulary object detectors, such as OWLv2 and Grounding DINO, behind one interface with text and image prompts. |
@@ -85,6 +87,7 @@ Give each repository exactly one of these category topics:
 | [FaissWrapper](https://github.com/ry-yoshida-dev/FaissWrapper) | A typed interface for FAISS similarity search that selects the index from a data type, search method, and metric. |
 | [HuggingFaceAccount](https://github.com/ry-yoshida-dev/HuggingFaceAccount) | Hugging Face Hub settings held in the program (token, endpoint, cache, offline per call), with login, credentials, and gated-repository access checks. |
 | [ModelDownloader](https://github.com/ry-yoshida-dev/ModelDownloader) | Downloads model weights declared with their format, license, and origin, refusing unsafe pickles and unpermitted uses, and mirrors redistributable weights to Hugging Face. |
+| [ModelLoader](https://github.com/ry-yoshida-dev/ModelLoader) | Loads PyTorch model weights from state dict files and transformers checkpoints without running code from them. |
 | [ParameterOptimizer](https://github.com/ry-yoshida-dev/ParameterOptimizer) | Tunes anything built from a DictConfig, given a search space that names only the keys to tune. |
 | [TimeSeriesDL](https://github.com/ry-yoshida-dev/TimeSeriesDL) | 87 deep learning models for time series forecasting, classification, and regression behind one PyTorch interface per task. |
 
