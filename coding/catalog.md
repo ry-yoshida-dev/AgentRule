@@ -32,6 +32,7 @@ Give each repository exactly one of these category topics:
 | [ImageDrawing](https://github.com/ry-yoshida-dev/ImageDrawing) | Draws anti-aliased points, lines, boxes, polygons, masks, and Unicode labels on PIL images or NumPy arrays through one interface over Pillow or OpenCV. |
 | [ImageExifExtractor](https://github.com/ry-yoshida-dev/ImageExifExtractor) | Reads Exif metadata, including GPS location and DJI gimbal angles, and writes location, direction, and capture time back into JPEG files. |
 | [ImageHash](https://github.com/ry-yoshida-dev/ImageHash) | Perceptual image hashes (pHash, average, block mean, wavelet, and more) and the distances between them. |
+| [ImageKeypoint](https://github.com/ry-yoshida-dev/ImageKeypoint) | Keypoint detection, descriptor matching, geometric verification, and optical flow on OpenCV, with every result as NumPy arrays. |
 | [ImageRegistration](https://github.com/ry-yoshida-dev/ImageRegistration) | Estimates a perspective transform between two frames by ECC, keypoint matching, or optical flow, and applies it frame by frame to video. |
 | [ImageTools](https://github.com/ry-yoshida-dev/ImageTools) | Image size type and resizing by scale, size, side, or padding for PIL images, NumPy arrays, torch tensors, and image containers. |
 | [OpenCVKeypoint](https://github.com/ry-yoshida-dev/OpenCVKeypoint) | Typed wrappers for OpenCV keypoint detection, descriptor matching, and dense and sparse optical flow. |
@@ -69,8 +70,10 @@ Give each repository exactly one of these category topics:
 | [OpenVocabularyDetector](https://github.com/ry-yoshida-dev/OpenVocabularyDetector) | Open-vocabulary object detectors, such as OWLv2 and Grounding DINO, behind one interface with text and image prompts. |
 | [OpenVocabularySegmentation](https://github.com/ry-yoshida-dev/OpenVocabularySegmentation) | Segmentation models of Hugging Face transformers behind interfaces for prompted, promptable, automatic, and video segmentation. |
 | [OVIR-GUI](https://github.com/ry-yoshida-dev/OVIR-GUI) | Browser interface to run, compare, and export open-vocabulary classification, detection, and segmentation on images and videos. |
+| [PointTracker](https://github.com/ry-yoshida-dev/PointTracker) | Pixel-level point tracking through video with CoTracker3, TAPIR, TAPNext, and AllTracker behind one interface, offline or frame by frame. |
 | [PoseEstimation](https://github.com/ry-yoshida-dev/PoseEstimation) | Human pose keypoint layouts with named body parts and side-colored skeletons, layout conversion, typed 2D and 3D poses, and a resolution-independent visualizer. |
 | [ReID-Inference](https://github.com/ry-yoshida-dev/ReID-Inference) | Person re-identification feature extraction from checkpoints of several popular codebases, one NumPy file per image. |
+| [Segmentation](https://github.com/ry-yoshida-dev/Segmentation) | Unified interface for supervised semantic, instance and panoptic segmentation models with canonical dataset class sets. |
 | [TorchModules](https://github.com/ry-yoshida-dev/TorchModules) | PyTorch inference helpers: device and float16 setup, config-driven torchvision preprocessing, and image datasets. |
 
 ## Machine learning
@@ -136,10 +139,12 @@ Give each repository exactly one of these category topics:
 | [HandednessRotation](https://github.com/ry-yoshida-dev/HandednessRotation) | 3D rotations tagged with the handedness of their coordinate frame, so mismatched conventions cannot be composed. |
 | [IntrinsicCalibration](https://github.com/ry-yoshida-dev/IntrinsicCalibration) | Camera intrinsics and lens distortion from images of a checkerboard or ChArUco board, with the standard deviation of every parameter. |
 | [MultiViewGeometry](https://github.com/ry-yoshida-dev/MultiViewGeometry) | Ray-based minimal solvers for any camera model: relative pose by the five- and eight-point methods, absolute pose by P3P, and triangulation, as sample consensus solvers. |
+| [MultiViewStereo](https://github.com/ry-yoshida-dev/MultiViewStereo) | Dense multi-view stereo on PyTorch: pinhole rendering of any camera model, view selection, ACMH/ACMM PatchMatch with a fused Metal kernel, and depth fusion into point clouds. |
 | [Projective](https://github.com/ry-yoshida-dev/Projective) | Projective geometry: essential and fundamental matrices, and perspective transforms estimated from point correspondences. |
 | [Rotation](https://github.com/ry-yoshida-dev/Rotation) | Immutable 3D rotations as matrices, rotation vectors, and quaternions, single or batched, with closed-form NumPy conversions, Jacobians, means, and vector alignment. |
 | [StereoMeasurement](https://github.com/ry-yoshida-dev/StereoMeasurement) | Stereo photogrammetry with any camera model: triangulation, rectification, disparity to depth, and distances and areas with propagated uncertainty. |
 | [StructureFromMotion](https://github.com/ry-yoshida-dev/StructureFromMotion) | Incremental structure from motion for any camera model, from keypoints and putative matches to refined cameras and points. |
+| [SurfaceReconstruction](https://github.com/ry-yoshida-dev/SurfaceReconstruction) | Screened Poisson and Delaunay graph-cut surface reconstruction with quadric decimation, on PyTorch with Metal kernels |
 | [ViewGraph](https://github.com/ry-yoshida-dev/ViewGraph) | Graphs of images linked by verified feature matches: feature tracks, connected components, and maximum spanning forests, with any two-view geometry on the edges. |
 
 ## Geospatial
@@ -149,6 +154,7 @@ Give each repository exactly one of these category topics:
 | [AddressCodecJP](https://github.com/ry-yoshida-dev/AddressCodecJP) | Normalizes Japanese addresses and converts them to and from address codes and coordinates of the Address Base Registry. |
 | [GeoCoordinate](https://github.com/ry-yoshida-dev/GeoCoordinate) | Geographic coordinates: distances, bearings, GeoJSON, and conversions between JGD2011, plane rectangular, UTM, and Web Mercator. |
 | [Georeferencing](https://github.com/ry-yoshida-dev/Georeferencing) | Places 3D reconstructions in the world: tangent frames, explicit heights, Exif GPS and RTK priors, ground control points, and accuracy reports. |
+| [OrthoMosaic](https://github.com/ry-yoshida-dev/OrthoMosaic) | DSM, DTM and true orthomosaics from photogrammetry: exact occlusion tracing, graph-cut seamlines, exposure gains, multiband blending and a GDAL-free COG writer |
 | [WebMap](https://github.com/ry-yoshida-dev/WebMap) | React map view for web GIS tools, with basemaps of Japan and the world, 3D terrain, and the exact extent shown. |
 
 ## Annotation formats
@@ -199,6 +205,9 @@ Give each repository exactly one of these category topics:
 | [DatetimeNormalizer](https://github.com/ry-yoshida-dev/DatetimeNormalizer) | Reads date and time text written in many ways, including Japanese notation, into one canonical value without guessing. |
 | [IDManager](https://github.com/ry-yoshida-dev/IDManager) | Thread-safe sequential integer IDs with a configurable start and step. |
 | [License](https://github.com/ry-yoshida-dev/License) | Describes code, model, and dataset licenses by their terms and assesses whether an intended use is permitted. |
+| [ParameterValidator](https://github.com/ry-yoshida-dev/ParameterValidator) | Runtime checks of parameter values that type annotations and range comparisons do not enforce. |
 | [ProgressBar](https://github.com/ry-yoshida-dev/ProgressBar) | Renders a progress bar with rich, tqdm, or another library available at runtime, falling back to a plain bar. |
 | [PythonEditHistory](https://github.com/ry-yoshida-dev/PythonEditHistory) | Dependency-free undo and redo history of immutable states, kept separately per key. |
+| [PythonQueue](https://github.com/ry-yoshida-dev/PythonQueue) | Embeddable job queue with priorities, preemption, resource limits, retries, progress, persistence, and a web API. |
+| [TSEditHistory](https://github.com/ry-yoshida-dev/TSEditHistory) | Dependency-free undo and redo history of immutable states, kept separately per key, in TypeScript. |
 | [Units](https://github.com/ry-yoshida-dev/Units) | Physical quantities and unit conversion for length, angle, time, speed, mass, temperature, pressure, and more. |
