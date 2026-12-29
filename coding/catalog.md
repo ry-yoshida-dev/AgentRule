@@ -71,7 +71,7 @@ Give each repository exactly one of these category topics:
 | [OpenVocabularySegmentation](https://github.com/ry-yoshida-dev/OpenVocabularySegmentation) | Segmentation models of Hugging Face transformers behind interfaces for prompted, promptable, automatic, and video segmentation. |
 | [OVIR-GUI](https://github.com/ry-yoshida-dev/OVIR-GUI) | Browser interface to run, compare, and export open-vocabulary classification, detection, and segmentation on images and videos. |
 | [PointTracker](https://github.com/ry-yoshida-dev/PointTracker) | Pixel-level point tracking through video with CoTracker3, TAPIR, TAPNext, and AllTracker behind one interface, offline or frame by frame. |
-| [PoseEstimation](https://github.com/ry-yoshida-dev/PoseEstimation) | Human pose keypoint layouts with named body parts and side-colored skeletons, layout conversion, typed 2D and 3D poses, and a resolution-independent visualizer. |
+| [PoseEstimation](https://github.com/ry-yoshida-dev/PoseEstimation) | Human pose estimation with ViTPose, RTMPose, RTMW, DWPose, RTMO, and MotionBERT 3D lifting behind one interface, with keypoint layouts, named body parts, typed 2D and 3D poses, and a visualizer. |
 | [ReID-Inference](https://github.com/ry-yoshida-dev/ReID-Inference) | Person re-identification feature extraction from checkpoints of several popular codebases, one NumPy file per image. |
 | [Segmentation](https://github.com/ry-yoshida-dev/Segmentation) | Unified interface for supervised semantic, instance and panoptic segmentation models with canonical dataset class sets. |
 | [TorchModules](https://github.com/ry-yoshida-dev/TorchModules) | PyTorch inference helpers: device and float16 setup, config-driven torchvision preprocessing, and image datasets. |
