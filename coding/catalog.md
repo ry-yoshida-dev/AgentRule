@@ -86,6 +86,7 @@ Give each repository exactly one of these category topics:
 | [DensityEstimation](https://github.com/ry-yoshida-dev/DensityEstimation) | Kernel density, Gaussian mixture, and k-NN density estimators behind one API, compared by cross-validation. |
 | [FaissWrapper](https://github.com/ry-yoshida-dev/FaissWrapper) | A typed interface for FAISS similarity search that selects the index from a data type, search method, and metric. |
 | [HuggingFaceAccount](https://github.com/ry-yoshida-dev/HuggingFaceAccount) | Hugging Face Hub settings held in the program (token, endpoint, cache, offline per call), with login, credentials, and gated-repository access checks. |
+| [LanguageModelAPI](https://github.com/ry-yoshida-dev/LanguageModelAPI) | One interface to the Claude, Gemini, GPT, and Grok APIs, switched by configuration, with images, PDFs, tool calls, JSON replies, streaming, and asyncio. |
 | [ModelDownloader](https://github.com/ry-yoshida-dev/ModelDownloader) | Downloads model weights declared with their format, license, and origin, refusing unsafe pickles and unpermitted uses, and mirrors redistributable weights to Hugging Face. |
 | [ModelLoader](https://github.com/ry-yoshida-dev/ModelLoader) | Loads PyTorch model weights from state dict files and transformers checkpoints without running code from them. |
 | [ParameterOptimizer](https://github.com/ry-yoshida-dev/ParameterOptimizer) | Tunes anything built from a DictConfig, given a search space that names only the keys to tune. |
@@ -130,8 +131,10 @@ Give each repository exactly one of these category topics:
 | [CADHandler](https://github.com/ry-yoshida-dev/CADHandler) | Builds solids from primitives and boolean operations over PythonSCAD and CadQuery, and exports STL, 3MF, and STEP. |
 | [CameraParameter](https://github.com/ry-yoshida-dev/CameraParameter) | Camera intrinsics, extrinsics and full camera parameters as arrays for photogrammetry and 3DGS, with COLMAP models and handedness tracking. |
 | [CartesianAxis3D](https://github.com/ry-yoshida-dev/CartesianAxis3D) | 3D Cartesian coordinate systems: axes, handedness, forward/right/up orientation, and the conventions of common software. |
+| [GaussianSplatting](https://github.com/ry-yoshida-dev/GaussianSplatting) | Trains and renders 3D Gaussian Splatting on Apple Silicon, with interchangeable training engines, msplat and metal-gauss, behind one interface. |
 | [Geometry](https://github.com/ry-yoshida-dev/Geometry) | 2D and 3D geometry primitives: points, lines, vectors, bounding boxes, polar coordinates, and surface normals. |
 | [HandednessRotation](https://github.com/ry-yoshida-dev/HandednessRotation) | 3D rotations tagged with the handedness of their coordinate frame, so mismatched conventions cannot be composed. |
+| [IntrinsicCalibration](https://github.com/ry-yoshida-dev/IntrinsicCalibration) | Camera intrinsics and lens distortion from images of a checkerboard or ChArUco board, with the standard deviation of every parameter. |
 | [MultiViewGeometry](https://github.com/ry-yoshida-dev/MultiViewGeometry) | Ray-based minimal solvers for any camera model: relative pose by the five- and eight-point methods, absolute pose by P3P, and triangulation, as sample consensus solvers. |
 | [Projective](https://github.com/ry-yoshida-dev/Projective) | Projective geometry: essential and fundamental matrices, and perspective transforms estimated from point correspondences. |
 | [Rotation](https://github.com/ry-yoshida-dev/Rotation) | Immutable 3D rotations as matrices, rotation vectors, and quaternions, single or batched, with closed-form NumPy conversions, Jacobians, means, and vector alignment. |
