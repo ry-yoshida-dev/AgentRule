@@ -73,6 +73,7 @@ Give each repository exactly one of these category topics:
 | [PointTracker](https://github.com/ry-yoshida-dev/PointTracker) | Pixel-level point tracking through video with CoTracker3, TAPIR, TAPNext, and AllTracker behind one interface, offline or frame by frame. |
 | [PoseEstimation](https://github.com/ry-yoshida-dev/PoseEstimation) | Human pose estimation with ViTPose, RTMPose, RTMW, DWPose, RTMO, and MotionBERT 3D lifting behind one interface, with keypoint layouts, named body parts, typed 2D and 3D poses, and a visualizer. |
 | [ReID-Inference](https://github.com/ry-yoshida-dev/ReID-Inference) | Person re-identification feature extraction from checkpoints of several popular codebases, one NumPy file per image. |
+| [sam31-tracker](https://github.com/ry-yoshida-dev/sam31-tracker) | Video object tracker of SAM 3.1 for PyTorch and transformers, up to 16 objects in one pass (SAM License of Meta) |
 | [Segmentation](https://github.com/ry-yoshida-dev/Segmentation) | Unified interface for supervised semantic, instance and panoptic segmentation models with canonical dataset class sets. |
 | [TorchModules](https://github.com/ry-yoshida-dev/TorchModules) | PyTorch inference helpers: device and float16 setup, config-driven torchvision preprocessing, and image datasets. |
 
