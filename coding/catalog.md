@@ -175,7 +175,7 @@ Give each repository exactly one of these category topics:
 | [FileDownloader](https://github.com/ry-yoshida-dev/FileDownloader) | Downloads files from URLs, Google Drive, and the Hugging Face Hub with sha256 verification, resumable transfers, mirror fallback, archive members, and a download policy. |
 | [FileHandler](https://github.com/ry-yoshida-dev/FileHandler) | Saves and loads JSON, pickle, YAML, and HDF5 with format detection and atomic replacement, plus text and XML helpers. |
 | [HDF5Container](https://github.com/ry-yoshida-dev/HDF5Container) | Reads and writes hierarchical HDF5 files, with a column store for many small fixed-shape rows. |
-| [PDFHandler](https://github.com/ry-yoshida-dev/PDFHandler) | Reads, renders, merges and encrypts PDF files with typed results, and makes scanned pages searchable. |
+| [PDFHandler](https://github.com/ry-yoshida-dev/PDFHandler) | Reads, creates, renders, merges and encrypts PDF files with typed results, and makes scanned pages searchable. |
 
 ## Configuration
 
