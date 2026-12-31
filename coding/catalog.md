@@ -176,6 +176,7 @@ Give each repository exactly one of these category topics:
 | [FileHandler](https://github.com/ry-yoshida-dev/FileHandler) | Saves and loads JSON, pickle, YAML, and HDF5 with format detection and atomic replacement, plus text and XML helpers. |
 | [HDF5Container](https://github.com/ry-yoshida-dev/HDF5Container) | Reads and writes hierarchical HDF5 files, with a column store for many small fixed-shape rows. |
 | [PDFHandler](https://github.com/ry-yoshida-dev/PDFHandler) | Reads, creates, renders, merges and encrypts PDF files with typed results, and makes scanned pages searchable. |
+| [TxtEncoding](https://github.com/ry-yoshida-dev/TxtEncoding) | Converts between bytes and text in Unicode and Japanese encodings, with byte order marks, line endings and encoding detection. |
 
 ## Configuration
 
