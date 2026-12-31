@@ -56,6 +56,7 @@ Give each repository exactly one of these category topics:
 | [AudioPlayer](https://github.com/ry-yoshida-dev/AudioPlayer) | Browser audio player with seeking and pitch-preserving speed control, streamed as seekable WAV by a Python server. |
 | [AudioSpectrogram](https://github.com/ry-yoshida-dev/AudioSpectrogram) | STFT and inverse STFT, mel and log-mel spectrograms, MFCC, and Griffin-Lim phase reconstruction on NumPy arrays. |
 | [FFmpegInstaller](https://github.com/ry-yoshida-dev/FFmpegInstaller) | Makes FFmpeg available when an application starts, offering to download its shared libraries on Windows. |
+| [SpeechRecognition](https://github.com/ry-yoshida-dev/SpeechRecognition) | Writes down speech with the time of every piece of text and makes subtitles, with interchangeable models (Haas-ja, Cohere Transcribe 2, Whisper). |
 
 ## Vision models
 
