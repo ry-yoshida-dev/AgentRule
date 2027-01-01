@@ -197,6 +197,10 @@ Give each repository exactly one of these category topics:
 
 | Repository | Description |
 |---|---|
+| [ColorPicker](https://github.com/ry-yoshida-dev/ColorPicker) | React controls for choosing colors, color schemes and color maps, for editors of tables, graphs and the like. |
+| [GraphEditor](https://github.com/ry-yoshida-dev/GraphEditor) | Spreadsheet-like editor making Matplotlib graphs in the browser, with every option, code and image export (prototype). |
+| [StyleControls](https://github.com/ry-yoshida-dev/StyleControls) | React controls for choosing lines, with the toolbars, popups and menus around them. |
+| [TableEditor](https://github.com/ry-yoshida-dev/TableEditor) | Spreadsheet-like table editor for React applications, with sheets, per-cell fonts and colors, and undo. |
 | [WebAuth](https://github.com/ry-yoshida-dev/WebAuth) | Sign-in for web applications: React screens and a FastAPI server, with email and password or OAuth and OpenID Connect providers. |
 | [WebOrganization](https://github.com/ry-yoshida-dev/WebOrganization) | Members, teams and projects for web applications sharing files: a FastAPI server with configurable ways of linking teams and projects. |
 
@@ -207,6 +211,7 @@ Give each repository exactly one of these category topics:
 | [ArrayType](https://github.com/ry-yoshida-dev/ArrayType) | NumPy array type aliases named by dtype, so one name always means the same dtype across packages. |
 | [CommandQueue](https://github.com/ry-yoshida-dev/CommandQueue) | Runs heavy commands of one machine in priority order within a shared memory limit. |
 | [DatetimeNormalizer](https://github.com/ry-yoshida-dev/DatetimeNormalizer) | Reads date and time text written in many ways, including Japanese notation, into one canonical value without guessing. |
+| [FontLibrary](https://github.com/ry-yoshida-dev/FontLibrary) | Keeps font files in a directory and hands the same fonts to Matplotlib and to web pages. |
 | [IDManager](https://github.com/ry-yoshida-dev/IDManager) | Thread-safe sequential integer IDs with a configurable start and step. |
 | [License](https://github.com/ry-yoshida-dev/License) | Describes code, model, and dataset licenses by their terms and assesses whether an intended use is permitted. |
 | [ParameterValidator](https://github.com/ry-yoshida-dev/ParameterValidator) | Runtime checks of parameter values that type annotations and range comparisons do not enforce. |
