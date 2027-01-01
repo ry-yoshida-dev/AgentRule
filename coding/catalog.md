@@ -35,7 +35,6 @@ Give each repository exactly one of these category topics:
 | [ImageKeypoint](https://github.com/ry-yoshida-dev/ImageKeypoint) | Keypoint detection, descriptor matching, geometric verification, and optical flow on OpenCV, with every result as NumPy arrays. |
 | [ImageRegistration](https://github.com/ry-yoshida-dev/ImageRegistration) | Estimates a perspective transform between two frames by ECC, keypoint matching, or optical flow, and applies it frame by frame to video. |
 | [ImageTools](https://github.com/ry-yoshida-dev/ImageTools) | Image size type and resizing by scale, size, side, or padding for PIL images, NumPy arrays, torch tensors, and image containers. |
-| [OpenCVKeypoint](https://github.com/ry-yoshida-dev/OpenCVKeypoint) | Typed wrappers for OpenCV keypoint detection, descriptor matching, and dense and sparse optical flow. |
 | [OpenCVUtility](https://github.com/ry-yoshida-dev/OpenCVUtility) | OpenCV flags, such as interpolation and USAC robust estimation, as typed enums resolved to cv2 constants. |
 | [SphereImageProcessor](https://github.com/ry-yoshida-dev/SphereImageProcessor) | Remaps fisheye and equirectangular images to other views from a field of view and a rotation. |
 
