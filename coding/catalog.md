@@ -113,7 +113,7 @@ Give each repository exactly one of these category topics:
 
 | Repository | Description |
 |---|---|
-| [ArrayUtility](https://github.com/ry-yoshida-dev/ArrayUtility) | NumPy utilities for streaming arrays: exponential moving averages and fixed-size ring buffers. |
+| [ArrayUtility](https://github.com/ry-yoshida-dev/ArrayUtility) | NumPy utilities: groups of rows in packed arrays, read-only views, ring buffers, and exponential moving averages. |
 | [Interpolation1d](https://github.com/ry-yoshida-dev/Interpolation1d) | Fills gaps in series observed at irregular integer indices, such as dropped frames, keeping observed values exactly. |
 | [KalmanFilter](https://github.com/ry-yoshida-dev/KalmanFilter) | Linear, extended, and unscented Kalman filters with kinematic, CTRV, and custom motion and measurement models. |
 | [SignalFilter](https://github.com/ry-yoshida-dev/SignalFilter) | IIR, FIR, and sliding window filters for sampled signals, applied with zero or causal phase. |
@@ -197,10 +197,10 @@ Give each repository exactly one of these category topics:
 
 | Repository | Description |
 |---|---|
-| [ColorPicker](https://github.com/ry-yoshida-dev/ColorPicker) | React controls for choosing colors, color schemes and color maps, for editors of tables, graphs and the like. |
+| [ColorPicker](https://github.com/ry-yoshida-dev/ColorPicker) | React controls for choosing colors, color schemes and color maps, for editors of tables, graphs and the like (prototype). |
 | [GraphEditor](https://github.com/ry-yoshida-dev/GraphEditor) | Spreadsheet-like editor making Matplotlib graphs in the browser, with every option, code and image export (prototype). |
-| [StyleControls](https://github.com/ry-yoshida-dev/StyleControls) | React controls for choosing lines, with the toolbars, popups and menus around them. |
-| [TableEditor](https://github.com/ry-yoshida-dev/TableEditor) | Spreadsheet-like table editor for React applications, with sheets, per-cell fonts and colors, and undo. |
+| [StyleControls](https://github.com/ry-yoshida-dev/StyleControls) | React controls for choosing lines, with the toolbars, popups and menus around them (prototype). |
+| [TableEditor](https://github.com/ry-yoshida-dev/TableEditor) | Spreadsheet-like table editor for React applications, with sheets, per-cell fonts and colors, and undo (prototype). |
 | [WebAuth](https://github.com/ry-yoshida-dev/WebAuth) | Sign-in for web applications: React screens and a FastAPI server, with email and password or OAuth and OpenID Connect providers. |
 | [WebOrganization](https://github.com/ry-yoshida-dev/WebOrganization) | Members, teams and projects for web applications sharing files: a FastAPI server with configurable ways of linking teams and projects. |
 
@@ -211,7 +211,7 @@ Give each repository exactly one of these category topics:
 | [ArrayType](https://github.com/ry-yoshida-dev/ArrayType) | NumPy array type aliases named by dtype, so one name always means the same dtype across packages. |
 | [CommandQueue](https://github.com/ry-yoshida-dev/CommandQueue) | Runs heavy commands of one machine in priority order within a shared memory limit. |
 | [DatetimeNormalizer](https://github.com/ry-yoshida-dev/DatetimeNormalizer) | Reads date and time text written in many ways, including Japanese notation, into one canonical value without guessing. |
-| [FontLibrary](https://github.com/ry-yoshida-dev/FontLibrary) | Keeps font files in a directory and hands the same fonts to Matplotlib and to web pages. |
+| [FontLibrary](https://github.com/ry-yoshida-dev/FontLibrary) | Keeps font files in a directory and hands the same fonts to Matplotlib and to web pages (prototype). |
 | [IDManager](https://github.com/ry-yoshida-dev/IDManager) | Thread-safe sequential integer IDs with a configurable start and step. |
 | [License](https://github.com/ry-yoshida-dev/License) | Describes code, model, and dataset licenses by their terms and assesses whether an intended use is permitted. |
 | [ParameterValidator](https://github.com/ry-yoshida-dev/ParameterValidator) | Runtime checks of parameter values that type annotations and range comparisons do not enforce. |
